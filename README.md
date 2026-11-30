@@ -1,5 +1,7 @@
 # ✅ tdc: CLI for Todoist
 
+[![circus](https://build.brkn.lol/badge/tdc.svg)](https://build.brkn.lol/badge/tdc)
+
 `tdc` is a lightweight Python command-line interface for interacting with [Todoist](https://todoist.com/).
 
 Powered by:
