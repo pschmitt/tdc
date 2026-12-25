@@ -12,7 +12,8 @@
         pkgs = nixpkgs.legacyPackages.${system};
 
         tdc = pkgs.python3Packages.buildPythonApplication {
-          pname = "tdc";
+          # The project name in pyproject.toml, which nixpkgs checks it against.
+          pname = "todoist-tdc";
           inherit ((builtins.fromTOML
             (builtins.readFile ./pyproject.toml)).project)
             version;
